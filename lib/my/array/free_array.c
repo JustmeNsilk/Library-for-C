@@ -11,7 +11,7 @@ void free_array(void *array)
 {
     if (!array)
         return;
-    for (size_t idx = 0; (*(void***)array)[idx]; idx++)
-        free((*(void***)array)[idx]);
+    for (size_t idx = 0; ((void**)array)[idx]; idx++)
+        free(((void**)array)[idx]);
     free(array);
 }

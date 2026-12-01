@@ -13,7 +13,7 @@ char *my_strncpy(char const *copy, char *paste, int lenght)
 
     if (!copy || !paste)
         return NULL;
-    for (; idx < lenght; idx++)
+    for (; idx < lenght && copy[idx]; idx++)
         paste[idx] = copy[idx];
     paste[idx] = '\0';
     return paste;

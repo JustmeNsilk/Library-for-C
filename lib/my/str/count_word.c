@@ -13,7 +13,7 @@ int my_count_word(char const *str, char const c)
     int count = 0;
 
     if (!str)
-        return ERROR;
+        return FAILURE;
     for (; str[idx]; idx++){
         if (str[idx] == c && str[idx - 1] != c)
             count++;

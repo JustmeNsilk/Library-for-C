@@ -59,6 +59,7 @@ clean:
 	find . -type f -name "*.gcno" -delete
 	find . -type f -name "*~" -delete
 	find . -type f -name "*#" -delete
+	find . -type f -name "vgcore*" -delete
 	echo "> root : [Done]"
 
 fclean:	clean epiclean
