@@ -15,8 +15,8 @@
 //---MACRO---//
 
     #define MEM_SIZE 25
-    #define IS_FULL(value) ((value % MEM_SIZE != 0) || !(value))
-    #define REAL_SIZE(value) (value / MEM_SIZE + IS_FULL(value) % MEM_SIZE)
+    #define IS_FULL(value) (value % MEM_SIZE == 0 || !(value) ? 0 : 1)
+    #define REAL_SIZE(value) (((value) / MEM_SIZE + IS_FULL(value)) * MEM_SIZE)
 
 //---FUNCTION---//
 size_t len_array(void const *array);
